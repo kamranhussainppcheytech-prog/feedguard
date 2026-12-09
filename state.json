@@ -3,11 +3,6 @@
   "status": "pending",
   "history": [
     {
-      "at": "2026-11-17T20:35:31+00:00",
-      "count": 24901,
-      "result": "published"
-    },
-    {
       "at": "2026-11-18T12:44:08+00:00",
       "count": 24901,
       "result": "published"
@@ -251,11 +246,16 @@
       "at": "2026-12-08T17:50:13+00:00",
       "count": 25123,
       "result": "still_waiting"
+    },
+    {
+      "at": "2026-12-09T03:24:23+00:00",
+      "count": 25123,
+      "result": "still_waiting"
     }
   ],
   "last_error": null,
   "last_count": 25123,
-  "last_run": "2026-12-08T17:50:13+00:00",
+  "last_run": "2026-12-09T03:24:23+00:00",
   "pending_count": 25123,
   "pending_at": "2026-11-19T12:35:54+00:00"
 }
